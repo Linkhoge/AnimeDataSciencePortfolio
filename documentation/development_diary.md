@@ -77,23 +77,19 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 
 **Work completed:**
 - Added a Decision Tree to predict whether an anime has a score of 7.5 or higher.
-- Used genre, type, age rating, episodes, release year and number of ratings as features.
-- Evaluated the model and added a confusion matrix and feature importance chart.
+- Used genre, type, age rating, episodes and release year as features.
+- Made the tree smaller so its rules are easier to read.
+- Added a confusion matrix, feature importance chart and tree visualisation.
 
-**Results so far:**
-- Accuracy: 0.907
-- Precision: 0.668
-- Recall: 0.344
-- F1: 0.454
-- ROC AUC: 0.906
-
-The high-rated group is much smaller than the other group, so accuracy on its own does not tell the full story.
+**Next step:**
+- Run the updated notebook again because the model features and tree settings have changed. The previous results no longer apply.
 
 ## Current work to do
 
-- Run and save the new PCA visualisation and cluster summary cells in the K-Means notebook.
-- Compare the Decision Tree results with Logistic Regression.
-- Finish the final report and check that all notebooks run correctly.
+- Run and save the new graph and cluster summary cells in the K-Means notebook.
+- Run and save the updated Decision Tree notebook.
+- Compare the final Decision Tree results with Logistic Regression.
+- Write the final report and check all notebooks run correctly.
 
 ## Weekly updates
 
