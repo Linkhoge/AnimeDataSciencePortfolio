@@ -31,31 +31,6 @@ The original dataset is kept separate from the cleaned version. The data prepara
 - Scikit-learn
 - Jupyter Notebook
 
-## Repository structure
-
-```text
-AnimeDataSciencePortfolio/
-│
-├── data/
-│   ├── popular_anime.csv
-│   └── cleaned_popular_anime.csv
-│
-├── documentation/
-│   ├── Data Science Project Proposal.docx
-│   ├── sources.md
-│   └── development_diary.md
-│
-├── notebooks/
-│   ├── data_preparation.ipynb
-│   ├── exploratory_analysis.ipynb
-│   ├── linear_regression.ipynb
-│   ├── logistic_regression.ipynb
-│   └── kmeans.ipynb
-│
-├── requirements.txt
-└── README.md
-```
-
 ## Notebooks
 
 The notebooks are intended to follow the project in order.
