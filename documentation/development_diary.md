@@ -17,8 +17,7 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 - Some columns had missing values.
 - Some values needed to be changed into numeric formats.
 
-**Next steps:**
-- Check the cleaned dataset before using it in the other notebooks.
+**Completed:** The cleaned dataset is used by the other notebooks.
 
 ### Linear regression
 
@@ -30,8 +29,7 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 **Problems or things I had to look at:**
 - The model did not explain all the differences in anime scores.
 
-**Next steps:**
-- Make the results and limitations clearer in the conclusion.
+**Completed:** The notebook includes the model results and limitations.
 
 ### Logistic regression
 
@@ -44,8 +42,7 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 - The classes are not evenly balanced, so accuracy is not enough on its own.
 - I needed to make sure the score was not included as an input feature.
 
-**Next steps:**
-- Explain the results and limitations more clearly.
+**Completed:** The notebook includes the model evaluation and limitations.
 
 ### K-Means clustering
 
@@ -57,8 +54,9 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 **Problems or things I had to look at:**
 - The silhouette scores were quite close, so I need to look at the clusters themselves as well.
 
-**Next steps:**
-- Run the new PCA visualisation and cluster summary cells, then explain what the clusters show.
+**Completed:**
+- Ran and saved the cluster graph and comparison table.
+- Added a short conclusion explaining what the clusters show.
 
 ## GitHub history
 
@@ -81,8 +79,9 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 - Made the tree smaller so its rules are easier to read.
 - Added a confusion matrix, feature importance chart and tree visualisation.
 
-**Next step:**
-- Run the updated notebook again because the model features and tree settings have changed. The previous results no longer apply.
+**Completed:**
+- Re-ran the updated notebook with the smaller tree and without the number of ratings as a feature.
+- Saved the updated evaluation results and tree visualisation.
 
 ## Current work to do
 
