@@ -1,60 +1,45 @@
 # Development Diary
 
-This is my development diary for the anime data science project. I will use it to keep track of the work and what still needs to be done.
+This file is a short record of the work on the anime data project. The dates for some of the earlier work were not saved, so I have grouped those notes by task instead.
 
-## Earlier project work
+## Data preparation
 
-The dates for most of this work are not shown in the GitHub history, so I have kept these as general notes.
+I loaded the Kaggle dataset and checked the columns, missing values and duplicate anime IDs. I removed duplicate IDs and cleaned some columns so the data could be used in the other notebooks.
 
-### Data preparation
+Some columns had a lot of missing values. I also had to change a few values into numbers and dates.
 
-**Work completed:**
-- Loaded the anime dataset and checked the columns and missing values.
-- Removed duplicate anime IDs and cleaned some of the data.
-- Saved a cleaned version of the dataset.
+## Exploratory analysis
 
-**Problems or things I had to look at:**
-- Some columns had missing values.
-- Some values needed to be changed into numeric formats.
+I made charts to get a better idea of what is in the dataset. I looked at anime scores, genres, types, release years, episode counts and the number of ratings.
 
-**Completed:** The cleaned dataset is used by the other notebooks.
+This helped me see what information was available before trying the models.
 
-### Linear regression
+## Linear regression
 
-**Work completed:**
-- Looked at the relationship between the number of ratings and anime scores.
-- Used a log transformation on the number of ratings.
-- Trained a linear regression model and compared it with a baseline.
+I checked whether anime with more ratings tend to have higher scores. The number of ratings has a very wide range, so I used a log transformation.
 
-**Problems or things I had to look at:**
-- The model did not explain all the differences in anime scores.
+I also compared the model with a simple baseline. The model does not explain every difference in anime scores, so its predictions have limits.
 
-**Completed:** The notebook includes the model results and limitations.
+## Logistic regression
 
-### Logistic regression
+I tested whether anime details could help predict if a score is 7.5 or higher. I tried different groups of features and checked the results using precision, recall, F1 and ROC AUC.
 
-**Work completed:**
-- Created a target to identify anime with a score of 7.5 or higher.
-- Tested different feature groups using logistic regression.
-- Evaluated the model using precision, recall, F1 and ROC AUC.
+The two score groups are not the same size. This means accuracy on its own does not tell the whole story. I also made sure the score itself was not used as an input to the model.
 
-**Problems or things I had to look at:**
-- The classes are not evenly balanced, so accuracy is not enough on its own.
-- I needed to make sure the score was not included as an input feature.
+## K-Means
 
-**Completed:** The notebook includes the model evaluation and limitations.
+I used score, number of ratings, episode count and release year to group similar anime. I scaled the features because they use different number ranges.
 
-### K-Means clustering
+I tested a few cluster numbers and looked at the elbow graph and silhouette scores. The scores were quite close, so the groups also need to be checked using the charts and summary table.
 
-**Work completed:**
-- Selected features for clustering and scaled the data.
-- Tested different numbers of clusters.
-- Checked the elbow method and silhouette scores.
+## Decision Tree
 
-**Problems or things I had to look at:**
-- The silhouette scores were quite close, so I need to look at the clusters themselves as well.
+I made a small decision tree to predict whether an anime score is 7.5 or higher. I left out the number of ratings so the model would focus on details such as genre, type, age rating, episodes and release year.
 
-**Completed:**
-- Ran and saved the cluster graph and comparison table.
-- Added a short conclusion explaining what the clusters show.
+I kept the tree shallow so its rules would be easier to read. The results also show that the model misses some anime that are actually in the high-score group.
 
+## Still to do
+
+- Check the results from all the notebooks.
+- Finish the final conclusions.
+- Complete and check the project report.
