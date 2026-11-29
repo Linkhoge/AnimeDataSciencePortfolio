@@ -58,7 +58,7 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 - The silhouette scores were quite close, so I need to look at the clusters themselves as well.
 
 **Next steps:**
-- Finish the PCA visualisation and explain what the clusters show.
+- Run the new PCA visualisation and cluster summary cells, then explain what the clusters show.
 
 ## GitHub history
 
@@ -73,12 +73,27 @@ The dates for most of this work are not shown in the GitHub history, so I have k
 - Added this development diary.
 - Checked the notebooks and noticed that the EDA notebook still needs to be completed.
 
+### Decision Tree
+
+**Work completed:**
+- Added a Decision Tree to predict whether an anime has a score of 7.5 or higher.
+- Used genre, type, age rating, episodes, release year and number of ratings as features.
+- Evaluated the model and added a confusion matrix and feature importance chart.
+
+**Results so far:**
+- Accuracy: 0.907
+- Precision: 0.668
+- Recall: 0.344
+- F1: 0.454
+- ROC AUC: 0.906
+
+The high-rated group is much smaller than the other group, so accuracy on its own does not tell the full story.
+
 ## Current work to do
 
-- Complete the exploratory data analysis notebook.
-- Finish the K-Means notebook.
-- Add a Decision Tree classifier and compare it with Logistic Regression.
-- Finish the final report and check that the notebooks run correctly.
+- Run and save the new PCA visualisation and cluster summary cells in the K-Means notebook.
+- Compare the Decision Tree results with Logistic Regression.
+- Finish the final report and check that all notebooks run correctly.
 
 ## Weekly updates
 
