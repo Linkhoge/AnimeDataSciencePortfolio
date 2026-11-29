@@ -42,8 +42,7 @@ The notebooks are intended to follow the project in order.
 | [Linear regression](notebooks/linear_regression.ipynb) | Investigates whether the number of ratings is related to an anime's average score. |
 | [Logistic regression](notebooks/logistic_regression.ipynb) | Tests whether anime features can help identify titles with a score of 7.5 or higher. |
 | [K-Means clustering](notebooks/kmeans.ipynb) | Uses score, popularity, episode count and release year to group similar anime. |
-
-| [Decision Tree](notebooks/decision_tree.ipynb) | Predicts whether an anime has a score of 7.5 or higher and shows which features the model uses. |
+| [Decision Tree](notebooks/decision_tree.ipynb) | Predicts whether an anime has a score of 7.5 or higher using genre and other anime details. |
 
 ## How to run the project
 
