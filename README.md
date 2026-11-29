@@ -38,12 +38,12 @@ The notebooks are intended to follow the project in order.
 | Notebook | Description |
 |---|---|
 | [Data preparation](notebooks/data_preparation.ipynb) | Checks the dataset, handles duplicate records, cleans text columns, converts numeric values and dates, and saves the cleaned data. |
-| [Exploratory analysis](notebooks/exploratory_analysis.ipynb) | This notebook is where I will explore the dataset using statistics and visualisations. It still needs to be completed. |
+| [Exploratory analysis](notebooks/exploratory_analysis.ipynb) | Explores missing values, scores, anime types, genres, release years, popularity and episode counts. |
 | [Linear regression](notebooks/linear_regression.ipynb) | Investigates whether the number of ratings is related to an anime's average score. |
 | [Logistic regression](notebooks/logistic_regression.ipynb) | Tests whether anime features can help identify titles with a score of 7.5 or higher. |
-| [K-Means clustering](notebooks/kmeans.ipynb) | Uses score, popularity, episode count and release year to look for groups of similar anime. |
+| [K-Means clustering](notebooks/kmeans.ipynb) | Uses score, popularity, episode count and release year to group similar anime. |
 
-A decision tree classifier is also being considered as an additional model so that its results can be compared with logistic regression. It is not included in the current notebook list yet.
+| [Decision Tree](notebooks/decision_tree.ipynb) | Predicts whether an anime has a score of 7.5 or higher and shows which features the model uses. |
 
 ## How to run the project
 
@@ -60,7 +60,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-4. Start with `data_preparation.ipynb` and then open the other notebooks.
+4. Start with `data_preparation.ipynb`, then run the other notebooks.
 
 The notebooks use relative file paths, so keep the folder structure the same when running them.
 
@@ -74,6 +74,4 @@ The project proposal, sources and development diary are in the `documentation` f
 
 ## Current progress
 
-The data preparation, linear regression, logistic regression and K-Means notebooks have been started. The exploratory analysis notebook and final project documentation still need work.
-
-I will update this README as the project is finished.
+The data preparation, exploratory analysis, linear regression, logistic regression, K-Means and Decision Tree notebooks are in the repository. The final conclusions and project report still need to be checked and completed.
